@@ -3,7 +3,7 @@ import React from "react";
 const Home = () => {
   const projects = [
     {
-      title: "Weather API",
+      title: "Weather APP",
       description:
         "A web app that fetches real-time weather data using an open weather API with location-based updates.",
       link: "https://github.com/Kundancse24/weather-app",
@@ -12,7 +12,7 @@ const Home = () => {
       title: "Portfolio",
       description:
         "A full‑stack portfolio app with a React frontend and a Spring Boot backend.",
-      link: "https://github.com/Kundancse24/Portfolio_Project",
+      link: "https://github.com/Kundancse24/react_portfolio",
     },
     {
       title: "Event Organiser website",
